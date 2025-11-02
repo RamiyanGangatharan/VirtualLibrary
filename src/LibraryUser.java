@@ -24,6 +24,7 @@ public class LibraryUser {
     private String lastName;
     private String role;
     private int bannerID;
+    private String password;
 
     // Getters & Setters
     public String getFirstName() { return firstName; }
@@ -34,6 +35,8 @@ public class LibraryUser {
     public void setRole(String role) { this.role = role; }
     public int getBannerID() { return bannerID; }
     public void setBannerID(int bannerID) { this.bannerID = bannerID; }
+    public String getPassword() { return password; }
+    public void setPassword(String password) { this.password = password; }
 
     /**
      * This is a constructor to define the structure for a user.
@@ -41,19 +44,20 @@ public class LibraryUser {
      * @param lastName lastname of the user
      * @param role role of the user
      */
-    public LibraryUser(String firstName, String lastName, String role) {
+    public LibraryUser(String firstName, String lastName, String role, String password) {
         this.firstName = firstName;
         this.lastName = lastName;
         this.role = role;
         this.bannerID = Utility.generateBannerID(role);
+        this.password = password;
     }
 
     // Default constructor
-    public LibraryUser() { this("John", "Doe", "Member"); }
+    public LibraryUser() { this("John", "Doe", "Member", "1234"); }
 
     /**
      * Makes the output of the user table clean
      * @return a formatted string for the display of users
      */
-    @Override public String toString() { return String.format("| %-15s | %-10s | %-10s |", firstName + " " + lastName, bannerID, role); }
+    @Override public String toString() { return String.format("| %-15s | %-10s | %-10s | %-10s |", firstName + " " + lastName, bannerID, role, password); }
 }

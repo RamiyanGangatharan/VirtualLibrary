@@ -73,6 +73,7 @@ public class UserCRUD {
         String firstName;
         String lastName;
         String normalizedRole;
+        String password;
 
         while (true) {
             System.out.print("Enter first name: ");
@@ -100,6 +101,7 @@ public class UserCRUD {
             }
 
             normalizedRole = Utility.capitalize(roleInput);
+
             if (!VALID_ROLES.contains(normalizedRole)) {
                 System.out.println("Invalid role. Must be one of: " + VALID_ROLES);
                 Utility.pause(150);
@@ -108,13 +110,16 @@ public class UserCRUD {
             break;
         }
 
-        LibraryUser newUser = new LibraryUser(firstName, lastName, normalizedRole);
+        // default password for all users till reset by user
+        password = "codeword";
+        LibraryUser newUser = new LibraryUser(firstName, lastName, normalizedRole, password);
         users.add(newUser);
         csvHandler.appendRow(newUser);
 
         System.out.println("\nCreating user...");
         Utility.pause(100);
         System.out.println("User successfully created!");
+        System.out.println("Your Banner ID is: " + newUser.getBannerID());
         Utility.pause(100);
     }
 
@@ -204,6 +209,7 @@ public class UserCRUD {
         System.out.println("1. Firstname");
         System.out.println("2. Lastname");
         System.out.println("3. Role");
+        System.out.println("4. Password");
         System.out.print("Choose an option: ");
 
         if (!scanner.hasNextInt()) {
@@ -234,6 +240,11 @@ public class UserCRUD {
                 }
                 userToUpdate.setRole(normalizedRole);
             }
+            case 4 -> {
+                System.out.print("Enter new password: ");
+                userToUpdate.setPassword(scanner.nextLine().trim());
+            }
+
             default -> {
                 System.out.println("Invalid option.");
                 return;

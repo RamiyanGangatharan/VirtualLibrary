@@ -1,5 +1,21 @@
-title, author, ISBN, publisher, year, genre, bookLength, isAvailable
-The Hobbit               , J.R.R Tolkien       , 9780345445605  , HarperCollins  , 1937  , Fiction        , 300  , true      
-Dune                     , urmom               , 9798458404112  , urdaddontexist , 1998  , Fiction        , 700  , true      
-DOOM: Eternal            , Activision          , 9797506725339  , Activision     , 1976  , Horror         , 600  , true      
-The Graeme Jefferys      , Graeme Jefferys     , 9782842392314  , Rami inc.      , 2025  , Horror         , 1000 , true      
+title,author,ISBN,publisher,year,genre,bookLength,isAvailable
+The Hobbit,J.R.R Tolkien,9780345445605,HarperCollins,1937,Fantasy,310,true
+Dune,Frank Herbert,9780441172719,Chilton Books,1965,Science Fiction,412,true
+The Catcher in the Rye,J.D. Salinger,9780316769488,Little Brown and Company,1951,Coming of Age,234,true
+To Kill a Mockingbird,Harper Lee,9780061120084,J.B. Lippincott and Co,1960,Classic,281,true
+1984,George Orwell,9780451524935,Signet Classics,1949,Dystopian,328,true
+Pride and Prejudice,Jane Austen,9780141439518,Penguin Classics,1813,Romance,279,true
+The Great Gatsby,F. Scott Fitzgerald,9780743273565,Scribner,1925,Tragedy,180,true
+Moby Dick,Herman Melville,9781503280786,CreateSpace,1851,Adventure,635,true
+The Fellowship of the Ring,J.R.R. Tolkien,9780547928210,Mariner Books,1954,Fantasy,423,true
+The Two Towers,J.R.R. Tolkien,9780547928203,Mariner Books,1954,Fantasy,352,true
+The Return of the King,J.R.R. Tolkien,9780547928197,Mariner Books,1955,Fantasy,416,true
+Brave New World,Aldous Huxley,9780060850524,Harper Perennial,1932,Dystopian,311,true
+Fahrenheit 451,Ray Bradbury,9781451673319,Scribner,1953,Science Fiction,194,true
+The Shining,Stephen King,9780307743657,Anchor Books,1977,Horror,447,true
+Dracula,Bram Stoker,9780486411095,Dover Publications,1897,Horror,418,true
+The Road,Cormac McCarthy,9780307387899,Vintage,2006,Post Apocalyptic,287,true
+The Martian,Andy Weir,9780804139021,Crown,2011,Science Fiction,369,true
+The Name of the Wind,Patrick Rothfuss,9780756404741,DAW Books,2007,Fantasy,662,true
+Gone Girl,Gillian Flynn,9780307588371,Crown Publishing,2012,Thriller,422,true
+Mistborn,Brandon Sanderson,9780765350381,Tor Books,2006,Fantasy,541,true
